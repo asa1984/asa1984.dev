@@ -1,5 +1,5 @@
 import type { ComponentProps } from "react";
-import { BiInfoCircle, BiPen } from "react-icons/bi";
+import { BiGlobe, BiInfoCircle, BiPen } from "react-icons/bi";
 import { MdKeyboardArrowDown, MdKeyboardArrowLeft } from "react-icons/md";
 import {
   SiGithub,
@@ -22,6 +22,7 @@ export const IconTypescript = (props: ComponentProps<typeof SiTypescript>) => (
   <SiTypescript {...props} />
 );
 export const IconReact = (props: ComponentProps<typeof SiReact>) => <SiReact {...props} />;
+export const IconGlobe = (props: ComponentProps<typeof BiGlobe>) => <BiGlobe {...props} />;
 export const IconInfo = (props: ComponentProps<typeof BiInfoCircle>) => <BiInfoCircle {...props} />;
 export const IconPen = (props: ComponentProps<typeof BiPen>) => <BiPen {...props} />;
 export const IconArrowDown = (props: ComponentProps<typeof MdKeyboardArrowDown>) => (
