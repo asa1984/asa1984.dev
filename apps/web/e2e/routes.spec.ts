@@ -7,6 +7,7 @@ const pages = [
   "/blog",
   "/context",
   "/profile",
+  "/card",
   ...slugsOf("blog").map((slug) => `/blog/${slug}`),
   ...slugsOf("context").map((slug) => `/context/${slug}`),
 ];
