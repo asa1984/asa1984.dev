@@ -1,7 +1,6 @@
+import { fmt } from "@asa1984/conceptory/fmt";
+import { lint, reactLint, testLint } from "@asa1984/conceptory/lint";
 import { defineConfig } from "vite-plus";
-
-import { fmt } from "./config/fmt.ts";
-import { lint, reactLint, testLint } from "./config/lint.ts";
 
 // Generated / build artifacts that lint and fmt must never touch.
 const generated = [
@@ -58,8 +57,8 @@ export default defineConfig({
         },
       },
       {
-        // tsgolint resolves this feature's hast/panda imports to error types
-        // (tsc is fine), so its type-aware findings here are artifacts.
+        // The type-aware linter (tsrs since Vite+ 1.7, tsgolint before) resolves this feature's
+        // hast/panda imports to error types (tsc is fine), so its findings here are artifacts.
         files: ["apps/web/src/features/markdown/**"],
         rules: {
           "typescript/no-unsafe-argument": "off",
@@ -90,6 +89,11 @@ export default defineConfig({
       "check:actions": { command: ["actionlint", "zizmor --offline .github"], cache: false },
       // Unused files, exports, and dependencies across the workspace (knip.config.ts).
       "check:knip": { command: "knip", cache: false },
+      // conceptory's ast-grep rules (sgconfig.yaml). ast-grep skips hidden directories unless they
+      // are given explicitly.
+      "check:ast-grep": { command: "ast-grep scan . .github", cache: false },
+      // conceptory's file name conventions, such as a workflow's name matching its file name.
+      "check:files": { command: "conceptory files check", cache: false },
     },
   },
 });
