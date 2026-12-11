@@ -22,7 +22,7 @@ catalog:
   katex: 0.19.1
   knip: 6.53.0
   mdast-util-to-hast: 13.2.2
-  node-html-parser: 9.0.15
+  node-html-parser: 9.0.16
   oxc-transform-react: 0.156.0
   react: 19.3.1
   react-dom: 19.3.1
