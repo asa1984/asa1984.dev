@@ -46,7 +46,7 @@ catalog:
   # vite-plus bundles its own Vite core; resolve every `vite` to it.
   vite: npm:@voidzero-dev/vite-plus-core@8.3.8000
   vite-plus: 1.7.0
-  wrangler: 4.171.1
+  wrangler: 4.172.0
   yaml: 2.9.1
   zod: 4.6.7
 # Security floors for transitive dependencies (pnpm audit, 2026-08-03, 2026-10-08, 2026-10-25).
