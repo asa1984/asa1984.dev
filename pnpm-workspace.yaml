@@ -20,7 +20,7 @@ catalog:
   feed: 6.0.0
   hast-util-to-jsx-runtime: 2.3.7
   katex: 0.19.1
-  knip: 6.53.0
+  knip: 6.54.0
   mdast-util-to-hast: 13.2.2
   node-html-parser: 9.0.16
   oxc-transform-react: 0.156.0
@@ -36,7 +36,7 @@ catalog:
   remark-math: 6.0.0
   remark-parse: 11.0.0
   remark-rehype: 11.1.2
-  sass: 1.108.2
+  sass: 1.109.0
   shiki: 4.6.1
   typescript: 7.0.2
   unified: 11.0.5
@@ -46,7 +46,7 @@ catalog:
   # vite-plus bundles its own Vite core; resolve every `vite` to it.
   vite: npm:@voidzero-dev/vite-plus-core@8.3.8000
   vite-plus: 1.7.0
-  wrangler: 4.172.0
+  wrangler: 4.172.1
   yaml: 2.9.1
   zod: 4.6.7
 # Security floors for transitive dependencies (pnpm audit, 2026-08-03, 2026-10-08, 2026-10-25).
