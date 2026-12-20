@@ -1,5 +1,3 @@
-// Each shiki language is imported on its own so that only the languages in use are bundled.
-/* oxlint-disable import/max-dependencies */
 import type {
   BundledHighlighterOptions,
   BundledLanguage,
