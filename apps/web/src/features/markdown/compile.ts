@@ -1,5 +1,3 @@
-// The unified pipeline imports each remark and rehype plugin it chains.
-/* oxlint-disable import/max-dependencies */
 import type { Root } from "hast";
 import rehypeKatex from "rehype-katex";
 import type { Options as PrettyCodeOptions } from "rehype-pretty-code";
