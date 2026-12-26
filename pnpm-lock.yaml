@@ -244,8 +244,8 @@ catalogs:
       specifier: 13.2.2
       version: 13.2.2
     node-html-parser:
-      specifier: 9.0.22
-      version: 9.0.22
+      specifier: 9.0.23
+      version: 9.0.23
     oxc-transform-react:
       specifier: 0.156.0
       version: 0.156.0
@@ -392,7 +392,7 @@ importers:
         version: 13.2.2
       node-html-parser:
         specifier: 'catalog:'
-        version: 9.0.22
+        version: 9.0.23
       react:
         specifier: 'catalog:'
         version: 19.3.1
@@ -4511,8 +4511,8 @@ packages:
     resolution: {integrity: sha512-VijLXbi3UACN69I0JVXJsX4tjACjNoQDgv2gTF6sx2wWEi8tkSg2eX8p5gSIFi8z2+DL3oHmY6OyKce38SDolg==}
     engines: {node: ^18 || ^20 || >= 21}
 
-  node-html-parser@9.0.22:
-    resolution: {integrity: sha512-R7HD3fEyVwkK7bTGYVEZSJF6XhTOvshPDSenuDVv7wDqXlnGxddVsyT3KkWFneKuTX0n2jnru3Hq01xEDbEPXA==}
+  node-html-parser@9.0.23:
+    resolution: {integrity: sha512-5t+g1EGzbto02ToRw0L7F1dqHunnGrhO5hoYFf8lJpPbvUApD2YhWCsX2VzEWz5GikEgFBQ0PvpLBcTnfC8F/g==}
 
   nth-check@3.0.1:
     resolution: {integrity: sha512-GX0gsdbGVCgnRgbeGaubfjpBXyYRWOOCVeYh08bSQvDZqxz5ndXs1OTfAt/h36G1xvI94YIspsI0sVFqAV9+RQ==}
@@ -9071,7 +9071,7 @@ snapshots:
 
   node-addon-api@8.9.2: {}
 
-  node-html-parser@9.0.22:
+  node-html-parser@9.0.23:
     dependencies:
       css-select: 7.0.0
       entities: 8.1.0
