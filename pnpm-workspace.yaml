@@ -19,7 +19,7 @@ catalog:
   "@void/react": 1.21.1
   feed: 6.0.0
   hast-util-to-jsx-runtime: 2.3.7
-  katex: 0.19.4
+  katex: 0.19.5
   knip: 6.59.0
   mdast-util-to-hast: 13.2.2
   node-html-parser: 9.0.25
