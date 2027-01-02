@@ -187,14 +187,14 @@ catalogs:
       specifier: 2026.12.0
       version: 2026.12.0
     '@fontsource-variable/inter':
-      specifier: 5.3.2
-      version: 5.3.2
+      specifier: 6.0.2
+      version: 6.0.2
     '@fontsource-variable/jetbrains-mono':
-      specifier: 5.3.1
-      version: 5.3.1
+      specifier: 6.0.2
+      version: 6.0.2
     '@fontsource-variable/noto-emoji':
-      specifier: 5.3.3
-      version: 5.3.3
+      specifier: 6.0.0
+      version: 6.0.0
     '@pandacss/dev':
       specifier: 2.8.0
       version: 2.8.0
@@ -353,13 +353,13 @@ importers:
     dependencies:
       '@fontsource-variable/inter':
         specifier: 'catalog:'
-        version: 5.3.2
+        version: 6.0.2
       '@fontsource-variable/jetbrains-mono':
         specifier: 'catalog:'
-        version: 5.3.1
+        version: 6.0.2
       '@fontsource-variable/noto-emoji':
         specifier: 'catalog:'
-        version: 5.3.3
+        version: 6.0.0
       '@pandacss/dev':
         specifier: 'catalog:'
         version: 2.8.0(@emnapi/core@2.0.0-beta.3)(@emnapi/runtime@2.0.0-beta.3)(postcss@8.5.35)
@@ -1042,14 +1042,14 @@ packages:
     cpu: [x64]
     os: [win32]
 
-  '@fontsource-variable/inter@5.3.2':
-    resolution: {integrity: sha512-uCZvVMkXSHx/ZIfx4ahVFFH1iyI+Lm2utPI5X12NXXfoAjWBm50tC6N9clm5vBrAl0Fm0sa5Vrnr1qYGcEs67A==}
+  '@fontsource-variable/inter@6.0.2':
+    resolution: {integrity: sha512-uAlj+iKhhJb1UCISBoaEvsUrZXHK/ku2MP63EB9jTkODXic6Huob0PSAkXhWLuGEN7Ug5lpjDtGF/T56ku3tNA==}
 
-  '@fontsource-variable/jetbrains-mono@5.3.1':
-    resolution: {integrity: sha512-vMT6GZLekHGSS+WxmiIcIiA7rStudDPKVMNezDVonS/8cVB12vyF0bhGAHWWBJuTq4c8VYf36/N+eMLhlPsQBg==}
+  '@fontsource-variable/jetbrains-mono@6.0.2':
+    resolution: {integrity: sha512-ZtMKYw/1Ls+hGmccjoLraPvM+sYCSMZx5A57ULC6aQJ+ppp1QWZGbas/7rz6a9FOJb6f/FvQBf3rKf/N90eWxw==}
 
-  '@fontsource-variable/noto-emoji@5.3.3':
-    resolution: {integrity: sha512-6mG2okktiF0rQXSWUGLt96JOsogbHRNs/s+QEpRwWI0oeegtUmma1zNoitP9IPqN4BC1hGao4DRiLMR/W/2hTw==}
+  '@fontsource-variable/noto-emoji@6.0.0':
+    resolution: {integrity: sha512-qwNczyhbUHyYVcRD/c58onUZF+TRzjFb4kxNs33g7Qrzb2NTJI6twWG+ACTeXnGzvuW72d6O1PXkasbRFx+ttA==}
 
   '@hono/bun@1.0.4':
     resolution: {integrity: sha512-Qp7RoXhCnz8/ASlCFSBcKQrnFgMEnnWYDYBwpYUZxnStadSueleN7DZ+B5YWjwwwJ0cZfl+LUJERiJokMvuLGg==}
@@ -5868,11 +5868,11 @@ snapshots:
   '@esbuild/win32-x64@0.28.2':
     optional: true
 
-  '@fontsource-variable/inter@5.3.2': {}
+  '@fontsource-variable/inter@6.0.2': {}
 
-  '@fontsource-variable/jetbrains-mono@5.3.1': {}
+  '@fontsource-variable/jetbrains-mono@6.0.2': {}
 
-  '@fontsource-variable/noto-emoji@5.3.3': {}
+  '@fontsource-variable/noto-emoji@6.0.0': {}
 
   '@hono/bun@1.0.4(hono@5.0.8)':
     dependencies:
